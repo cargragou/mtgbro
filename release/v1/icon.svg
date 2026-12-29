@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="night" cx="50%" cy="20%" r="85%">
+      <stop offset="0" stop-color="#2a2f52"/>
+      <stop offset="1" stop-color="#0b0d15"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7dfa4"/>
+      <stop offset="1" stop-color="#c89a4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#night)"/>
+  <path fill="url(#gold)" d="M256 108 384 182v148l-128 74-128-74V182zm0 26-106 61v122l106 61 106-61V195z"/>
+  <path fill="url(#gold)" d="m256 160 22 74 74 22-74 22-22 74-22-74-74-22 74-22z"/>
+</svg>
